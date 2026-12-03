@@ -11,3 +11,7 @@ Baseline configuration files, one folder per app. Installed by [setup-my-mac](ht
 | `vim/.gvimrc` | `~/.gvimrc` |
 | `hammerspoon/init.lua` | `~/.hammerspoon/init.lua` |
 | `iterm2/com.googlecode.iterm2.plist` | `~/.iterm2/com.googlecode.iterm2.plist` |
+
+## Shell configs
+
+`fish/config.fish` and `zsh/.zshrc` set up every tool, but each line is guarded and does nothing if its tool isn't installed. Homebrew's setup comes first (in `config.fish`, and in `.zprofile` for zsh) since the other tools are installed through it.
