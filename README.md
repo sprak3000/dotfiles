@@ -14,4 +14,4 @@ Baseline configuration files, one folder per app. Installed by [setup-my-mac](ht
 
 ## Shell configs
 
-`fish/config.fish` and `zsh/.zshrc` set up every tool, but each line is guarded and does nothing if its tool isn't installed. Homebrew's setup comes first (in `config.fish`, and in `.zprofile` for zsh) since the other tools are installed through it.
+`fish/config.fish` and `zsh/.zshrc` set up every tool, but each line is guarded and does nothing if its tool isn't installed. The exception is Homebrew's own `shellenv` line, which setup always installs; it comes first (in `config.fish`, and in `.zprofile` for zsh) since the other tools are installed through it.

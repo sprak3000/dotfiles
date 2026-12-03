@@ -1,7 +1,5 @@
 # Homebrew: must come first, everything below comes from it
-if test -x /opt/homebrew/bin/brew
-    /opt/homebrew/bin/brew shellenv fish | source
-end
+eval "$(/opt/homebrew/bin/brew shellenv fish)"
 
 # autojump
 if test -f $HOMEBREW_PREFIX/share/autojump/autojump.fish
