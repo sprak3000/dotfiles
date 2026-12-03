@@ -1,0 +1,9 @@
+# autojump
+if [[ -f $HOMEBREW_PREFIX/etc/profile.d/autojump.sh ]]; then
+  source $HOMEBREW_PREFIX/etc/profile.d/autojump.sh
+fi
+
+# vfox
+if command -v vfox >/dev/null; then
+  eval "$(vfox activate zsh)"
+fi
