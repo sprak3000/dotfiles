@@ -8,6 +8,7 @@ Baseline configuration files, one folder per app.
 | `git/config` | `~/.config/git/config` |
 | `hammerspoon/init.lua` | `~/.hammerspoon/init.lua` |
 | `iterm2/com.googlecode.iterm2.plist` | `~/.iterm2/com.googlecode.iterm2.plist` |
+| `ssh/config` | `~/.ssh/config` |
 | `vim/.gvimrc` | `~/.gvimrc` |
 | `vim/.vimrc` | `~/.vimrc` |
 | `zsh/.zprofile` | `~/.zprofile` |
