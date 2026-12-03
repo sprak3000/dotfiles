@@ -23,13 +23,13 @@ hs.window.filter.ignoreAlways['Slack Helper (Renderer)'] = true
 -- ================================== Setup Menu ==================================
 
 menubar = hs.menubar.new()
-menubar:setIcon(hs.image.imageFromName("NSTouchBarIconViewTemplate"))
 
 if menubar then
+    menubar:setIcon(hs.image.imageFromName("NSTouchBarIconViewTemplate"))
+
     local menuItems = {}
 
     menuItems = arrangeDesktop:addMenuItems(menuItems)
 
     menubar:setMenu(menuItems)
 end
-

@@ -1,3 +1,2 @@
 colorscheme slate
 set number
-
