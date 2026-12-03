@@ -1,0 +1,6 @@
+[core]
+	autocrlf = input
+[user]
+	name = sprak
+[alias]
+	emptycommit = commit --allow-empty
