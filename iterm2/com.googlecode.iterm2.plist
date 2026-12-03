@@ -2188,24 +2188,32 @@
 				<key>Has Toolbelt</key>
 				<false/>
 				<key>Height</key>
-				<real>772</real>
+				<real>730</real>
 				<key>Hide After Opening</key>
 				<false/>
 				<key>Hiding Toolbelt Should Resize Window</key>
 				<true/>
+				<key>Initial Profile</key>
+				<dict/>
 				<key>Is Hotkey Window</key>
 				<false/>
 				<key>Saved Window Type</key>
 				<integer>0</integer>
 				<key>Screen</key>
 				<integer>0</integer>
+				<key>Scroller Width</key>
+				<real>17</real>
 				<key>Selected Tab Index</key>
-				<integer>0</integer>
+				<integer>2</integer>
 				<key>Tabs</key>
 				<array>
 					<dict>
+						<key>Pinned</key>
+						<false/>
 						<key>Root</key>
 						<dict>
+							<key>Splitter ID</key>
+							<string>443DC59B-4766-4A72-99B1-311E360EAC64</string>
 							<key>Subviews</key>
 							<array>
 								<dict>
@@ -2217,165 +2225,180 @@
 										<dict>
 											<key>ASCII Anti Aliased</key>
 											<true/>
+											<key>ASCII Ligatures</key>
+											<false/>
 											<key>Ambiguous Double Width</key>
 											<false/>
 											<key>Ansi 0 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Green Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Red Component</key>
-												<real>0.0</real>
+												<string>0</string>
 											</dict>
 											<key>Ansi 1 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Green Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Red Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.8</string>
 											</dict>
 											<key>Ansi 10 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.2039216</string>
 												<key>Green Component</key>
-												<real>1</real>
+												<string>0.8862745</string>
 												<key>Red Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.5411764999999999</string>
 											</dict>
 											<key>Ansi 11 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.3098039</string>
 												<key>Green Component</key>
-												<real>1</real>
+												<string>0.9137255</string>
 												<key>Red Component</key>
-												<real>1</real>
+												<string>0.9882353</string>
 											</dict>
 											<key>Ansi 12 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>1</real>
+												<string>0.8117647</string>
 												<key>Green Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.6235294</string>
 												<key>Red Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.4470588</string>
 											</dict>
 											<key>Ansi 13 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>1</real>
+												<string>0.6588235</string>
 												<key>Green Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.4980392</string>
 												<key>Red Component</key>
-												<real>1</real>
+												<string>0.6784314</string>
 											</dict>
 											<key>Ansi 14 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>1</real>
+												<string>0.8862745</string>
 												<key>Green Component</key>
-												<real>1</real>
+												<string>0.8862745</string>
 												<key>Red Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.2039216</string>
 											</dict>
 											<key>Ansi 15 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>1</real>
+												<string>0.9254902</string>
 												<key>Green Component</key>
-												<real>1</real>
+												<string>0.9333333</string>
 												<key>Red Component</key>
-												<real>1</real>
+												<string>0.9333333</string>
 											</dict>
 											<key>Ansi 2 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.0</real>
+												<string>0.02352941</string>
 												<key>Green Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.6039215999999999</string>
 												<key>Red Component</key>
-												<real>0.0</real>
+												<string>0.3058824</string>
 											</dict>
 											<key>Ansi 3 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Green Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.627451</string>
 												<key>Red Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.7686275</string>
 											</dict>
 											<key>Ansi 4 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.6431373</string>
 												<key>Green Component</key>
-												<real>0.0</real>
+												<string>0.3960784</string>
 												<key>Red Component</key>
-												<real>0.0</real>
+												<string>0.2039216</string>
 											</dict>
 											<key>Ansi 5 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.4823529</string>
 												<key>Green Component</key>
-												<real>0.0</real>
+												<string>0.3137255</string>
 												<key>Red Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.4588235</string>
 											</dict>
 											<key>Ansi 6 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.6039215999999999</string>
 												<key>Green Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.5960785</string>
 												<key>Red Component</key>
-												<real>0.0</real>
+												<string>0.02352941</string>
 											</dict>
 											<key>Ansi 7 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.8117647</string>
 												<key>Green Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.8431373</string>
 												<key>Red Component</key>
-												<real>0.73333334922790527</real>
+												<string>0.827451</string>
 											</dict>
 											<key>Ansi 8 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.3254902</string>
 												<key>Green Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.3411765</string>
 												<key>Red Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.3333333</string>
 											</dict>
 											<key>Ansi 9 Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.1607843</string>
 												<key>Green Component</key>
-												<real>0.3333333432674408</real>
+												<string>0.1607843</string>
 												<key>Red Component</key>
-												<real>1</real>
+												<string>0.9372549</string>
 											</dict>
 											<key>BM Growl</key>
 											<true/>
 											<key>Background Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Green Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Red Component</key>
-												<real>0.0</real>
+												<string>0</string>
 											</dict>
 											<key>Background Image Location</key>
 											<string></string>
+											<key>Badge Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>0.5</real>
+												<key>Blue Component</key>
+												<real>0.0</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.14910027384757996</real>
+												<key>Red Component</key>
+												<real>1</real>
+											</dict>
 											<key>Blinking Cursor</key>
 											<false/>
 											<key>Blur</key>
@@ -2383,11 +2406,11 @@
 											<key>Bold Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>1</real>
+												<string>1</string>
 												<key>Green Component</key>
-												<real>1</real>
+												<string>1</string>
 												<key>Red Component</key>
-												<real>1</real>
+												<string>1</string>
 											</dict>
 											<key>Character Encoding</key>
 											<integer>4</integer>
@@ -2396,25 +2419,40 @@
 											<key>Columns</key>
 											<integer>80</integer>
 											<key>Command</key>
-											<string></string>
+											<string>/usr/local/bin/fish</string>
 											<key>Cursor Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.73333334922790527</real>
+												<string>1</string>
 												<key>Green Component</key>
-												<real>0.73333334922790527</real>
+												<string>1</string>
 												<key>Red Component</key>
-												<real>0.73333334922790527</real>
+												<string>1</string>
+											</dict>
+											<key>Cursor Guide Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>0.25</real>
+												<key>Blue Component</key>
+												<real>1</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.92681378126144409</real>
+												<key>Red Component</key>
+												<real>0.70214027166366577</real>
 											</dict>
 											<key>Cursor Text Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>1</real>
+												<string>0</string>
 												<key>Green Component</key>
-												<real>1</real>
+												<string>0</string>
 												<key>Red Component</key>
-												<real>1</real>
+												<string>0</string>
 											</dict>
+											<key>Cursor Type</key>
+											<integer>2</integer>
 											<key>Custom Command</key>
 											<string>No</string>
 											<key>Custom Directory</key>
@@ -2430,18 +2468,517 @@
 											<key>Foreground Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.73333334922790527</real>
+												<string>1</string>
 												<key>Green Component</key>
-												<real>0.73333334922790527</real>
+												<string>1</string>
 												<key>Red Component</key>
-												<real>0.73333334922790527</real>
+												<string>1</string>
 											</dict>
 											<key>Guid</key>
-											<string>E7BE3285-E7A8-49FE-8950-2111872D5748</string>
+											<string>E7EA9509-2E51-428B-9F22-F843F5A27F92</string>
 											<key>Horizontal Spacing</key>
 											<real>1</real>
 											<key>Idle Code</key>
 											<integer>0</integer>
+											<key>Initial Text</key>
+											<string></string>
+											<key>Jobs to Ignore</key>
+											<array>
+												<string>rlogin</string>
+												<string>ssh</string>
+												<string>slogin</string>
+												<string>telnet</string>
+											</array>
+											<key>Keyboard Map</key>
+											<dict/>
+											<key>Link Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>1</real>
+												<key>Blue Component</key>
+												<real>0.73422712087631226</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.35915297269821167</real>
+												<key>Red Component</key>
+												<real>0.0</real>
+											</dict>
+											<key>Mouse Reporting</key>
+											<true/>
+											<key>Name</key>
+											<string>Default</string>
+											<key>Non Ascii Font</key>
+											<string>Monaco 12</string>
+											<key>Non-ASCII Anti Aliased</key>
+											<true/>
+											<key>Normal Font</key>
+											<string>JetBrainsMono-Regular 17</string>
+											<key>Option Key Sends</key>
+											<integer>0</integer>
+											<key>Original Guid</key>
+											<string>E7BE3285-E7A8-49FE-8950-2111872D5748</string>
+											<key>Prompt Before Closing 2</key>
+											<false/>
+											<key>Right Option Key Sends</key>
+											<integer>0</integer>
+											<key>Rows</key>
+											<integer>25</integer>
+											<key>Screen</key>
+											<integer>-1</integer>
+											<key>Scrollback Lines</key>
+											<integer>1000</integer>
+											<key>Selected Text Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0</string>
+											</dict>
+											<key>Selection Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>1</string>
+												<key>Green Component</key>
+												<string>0.8353</string>
+												<key>Red Component</key>
+												<string>0.7098</string>
+											</dict>
+											<key>Send Code When Idle</key>
+											<false/>
+											<key>Shortcut</key>
+											<string></string>
+											<key>Silence Bell</key>
+											<false/>
+											<key>Sync Title</key>
+											<false/>
+											<key>Tags</key>
+											<array/>
+											<key>Terminal Type</key>
+											<string>xterm-256color</string>
+											<key>Transparency</key>
+											<real>0.0</real>
+											<key>Triggers</key>
+											<array>
+												<dict>
+													<key>action</key>
+													<string>iTermEnterWorkgroupTrigger</string>
+													<key>contentregex</key>
+													<string></string>
+													<key>disabled</key>
+													<false/>
+													<key>eventParams</key>
+													<dict>
+														<key>jobName</key>
+														<string>claude</string>
+													</dict>
+													<key>matchType</key>
+													<integer>113</integer>
+													<key>parameter</key>
+													<string>builtin.claudeCode</string>
+													<key>partial</key>
+													<false/>
+													<key>regex</key>
+													<string></string>
+												</dict>
+												<dict>
+													<key>action</key>
+													<string>iTermExitWorkgroupTrigger</string>
+													<key>contentregex</key>
+													<string></string>
+													<key>disabled</key>
+													<false/>
+													<key>eventParams</key>
+													<dict>
+														<key>jobName</key>
+														<string>claude</string>
+														<key>leaderOnly</key>
+														<true/>
+													</dict>
+													<key>matchType</key>
+													<integer>114</integer>
+													<key>parameter</key>
+													<string></string>
+													<key>partial</key>
+													<false/>
+													<key>regex</key>
+													<string></string>
+												</dict>
+											</array>
+											<key>Unlimited Scrollback</key>
+											<false/>
+											<key>Use Bold Font</key>
+											<true/>
+											<key>Use Bright Bold</key>
+											<true/>
+											<key>Use Italic Font</key>
+											<true/>
+											<key>Use Non-ASCII Font</key>
+											<false/>
+											<key>Vertical Spacing</key>
+											<real>1</real>
+											<key>Visual Bell</key>
+											<true/>
+											<key>Window Type</key>
+											<integer>0</integer>
+											<key>Working Directory</key>
+											<string>/Users/sprak</string>
+										</dict>
+										<key>Clippings Visible</key>
+										<false/>
+										<key>Columns</key>
+										<integer>124</integer>
+										<key>Is UTF-8</key>
+										<true/>
+										<key>Last Activity Ordinal</key>
+										<integer>93</integer>
+										<key>Name Controller State</key>
+										<dict>
+											<key>icon title stack</key>
+											<array/>
+											<key>window title stack</key>
+											<array/>
+										</dict>
+										<key>Overridden Fields</key>
+										<array>
+											<string>Keyboard Map</string>
+											<string>Original Guid</string>
+											<string>Guid</string>
+										</array>
+										<key>Program</key>
+										<dict>
+											<key>Type</key>
+											<string>Shell Launcher</string>
+										</dict>
+										<key>Rows</key>
+										<integer>28</integer>
+										<key>Session GUID</key>
+										<string>1753CC1A-C271-4C70-94F1-5A88C56664F8</string>
+										<key>Session Stable ID</key>
+										<string>ptys_ACJ4D9740MSFZ</string>
+										<key>Short Lived Single Use</key>
+										<false/>
+										<key>Should Expect Prompt Marks</key>
+										<true/>
+										<key>Substitutions</key>
+										<dict>
+											<key>$$$$</key>
+											<string>$$</string>
+										</dict>
+										<key>Working Directory</key>
+										<string>/Users/sprak/github.com/BetterPool/splash-android</string>
+									</dict>
+									<key>View Type</key>
+									<string>SessionView</string>
+									<key>frame</key>
+									<dict>
+										<key>height</key>
+										<real>662</real>
+										<key>width</key>
+										<real>1267</real>
+										<key>x</key>
+										<real>0.0</real>
+										<key>y</key>
+										<real>0.0</real>
+									</dict>
+								</dict>
+							</array>
+							<key>View Type</key>
+							<string>Splitter</string>
+							<key>frame</key>
+							<dict>
+								<key>height</key>
+								<real>662</real>
+								<key>width</key>
+								<real>1267</real>
+								<key>x</key>
+								<real>0.0</real>
+								<key>y</key>
+								<real>0.0</real>
+							</dict>
+							<key>isVertical</key>
+							<false/>
+						</dict>
+						<key>Tab GUID</key>
+						<string>A729D457-1453-4BDA-87F3-9D867C070B9A</string>
+					</dict>
+					<dict>
+						<key>Pinned</key>
+						<false/>
+						<key>Root</key>
+						<dict>
+							<key>Splitter ID</key>
+							<string>59FD5B47-9B42-473A-AF55-602FC438A844</string>
+							<key>Subviews</key>
+							<array>
+								<dict>
+									<key>Is Active</key>
+									<integer>1</integer>
+									<key>Session</key>
+									<dict>
+										<key>Bookmark</key>
+										<dict>
+											<key>ASCII Anti Aliased</key>
+											<true/>
+											<key>ASCII Ligatures</key>
+											<false/>
+											<key>Ambiguous Double Width</key>
+											<false/>
+											<key>Ansi 0 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0</string>
+											</dict>
+											<key>Ansi 1 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0.8</string>
+											</dict>
+											<key>Ansi 10 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.2039216</string>
+												<key>Green Component</key>
+												<string>0.8862745</string>
+												<key>Red Component</key>
+												<string>0.5411764999999999</string>
+											</dict>
+											<key>Ansi 11 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.3098039</string>
+												<key>Green Component</key>
+												<string>0.9137255</string>
+												<key>Red Component</key>
+												<string>0.9882353</string>
+											</dict>
+											<key>Ansi 12 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.8117647</string>
+												<key>Green Component</key>
+												<string>0.6235294</string>
+												<key>Red Component</key>
+												<string>0.4470588</string>
+											</dict>
+											<key>Ansi 13 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.6588235</string>
+												<key>Green Component</key>
+												<string>0.4980392</string>
+												<key>Red Component</key>
+												<string>0.6784314</string>
+											</dict>
+											<key>Ansi 14 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.8862745</string>
+												<key>Green Component</key>
+												<string>0.8862745</string>
+												<key>Red Component</key>
+												<string>0.2039216</string>
+											</dict>
+											<key>Ansi 15 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.9254902</string>
+												<key>Green Component</key>
+												<string>0.9333333</string>
+												<key>Red Component</key>
+												<string>0.9333333</string>
+											</dict>
+											<key>Ansi 2 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.02352941</string>
+												<key>Green Component</key>
+												<string>0.6039215999999999</string>
+												<key>Red Component</key>
+												<string>0.3058824</string>
+											</dict>
+											<key>Ansi 3 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0.627451</string>
+												<key>Red Component</key>
+												<string>0.7686275</string>
+											</dict>
+											<key>Ansi 4 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.6431373</string>
+												<key>Green Component</key>
+												<string>0.3960784</string>
+												<key>Red Component</key>
+												<string>0.2039216</string>
+											</dict>
+											<key>Ansi 5 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.4823529</string>
+												<key>Green Component</key>
+												<string>0.3137255</string>
+												<key>Red Component</key>
+												<string>0.4588235</string>
+											</dict>
+											<key>Ansi 6 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.6039215999999999</string>
+												<key>Green Component</key>
+												<string>0.5960785</string>
+												<key>Red Component</key>
+												<string>0.02352941</string>
+											</dict>
+											<key>Ansi 7 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.8117647</string>
+												<key>Green Component</key>
+												<string>0.8431373</string>
+												<key>Red Component</key>
+												<string>0.827451</string>
+											</dict>
+											<key>Ansi 8 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.3254902</string>
+												<key>Green Component</key>
+												<string>0.3411765</string>
+												<key>Red Component</key>
+												<string>0.3333333</string>
+											</dict>
+											<key>Ansi 9 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.1607843</string>
+												<key>Green Component</key>
+												<string>0.1607843</string>
+												<key>Red Component</key>
+												<string>0.9372549</string>
+											</dict>
+											<key>BM Growl</key>
+											<true/>
+											<key>Background Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0</string>
+											</dict>
+											<key>Background Image Location</key>
+											<string></string>
+											<key>Badge Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>0.5</real>
+												<key>Blue Component</key>
+												<real>0.0</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.14910027384757996</real>
+												<key>Red Component</key>
+												<real>1</real>
+											</dict>
+											<key>Blinking Cursor</key>
+											<false/>
+											<key>Blur</key>
+											<false/>
+											<key>Bold Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>1</string>
+												<key>Green Component</key>
+												<string>1</string>
+												<key>Red Component</key>
+												<string>1</string>
+											</dict>
+											<key>Character Encoding</key>
+											<integer>4</integer>
+											<key>Close Sessions On End</key>
+											<true/>
+											<key>Columns</key>
+											<integer>80</integer>
+											<key>Command</key>
+											<string>/usr/local/bin/fish</string>
+											<key>Cursor Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>1</string>
+												<key>Green Component</key>
+												<string>1</string>
+												<key>Red Component</key>
+												<string>1</string>
+											</dict>
+											<key>Cursor Guide Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>0.25</real>
+												<key>Blue Component</key>
+												<real>1</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.92681378126144409</real>
+												<key>Red Component</key>
+												<real>0.70214027166366577</real>
+											</dict>
+											<key>Cursor Text Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0</string>
+											</dict>
+											<key>Cursor Type</key>
+											<integer>2</integer>
+											<key>Custom Command</key>
+											<string>No</string>
+											<key>Custom Directory</key>
+											<string>No</string>
+											<key>Default Bookmark</key>
+											<string>No</string>
+											<key>Description</key>
+											<string>Default</string>
+											<key>Disable Window Resizing</key>
+											<true/>
+											<key>Flashing Bell</key>
+											<false/>
+											<key>Foreground Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>1</string>
+												<key>Green Component</key>
+												<string>1</string>
+												<key>Red Component</key>
+												<string>1</string>
+											</dict>
+											<key>Guid</key>
+											<string>48B5FBDE-8B31-49BE-8DC4-72141F89FCEB</string>
+											<key>Horizontal Spacing</key>
+											<real>1</real>
+											<key>Idle Code</key>
+											<integer>0</integer>
+											<key>Initial Text</key>
+											<string></string>
 											<key>Jobs to Ignore</key>
 											<array>
 												<string>rlogin</string>
@@ -2732,6 +3269,19 @@
 													<string>[1;5F</string>
 												</dict>
 											</dict>
+											<key>Link Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>1</real>
+												<key>Blue Component</key>
+												<real>0.73422712087631226</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.35915297269821167</real>
+												<key>Red Component</key>
+												<real>0.0</real>
+											</dict>
 											<key>Mouse Reporting</key>
 											<true/>
 											<key>Name</key>
@@ -2741,9 +3291,11 @@
 											<key>Non-ASCII Anti Aliased</key>
 											<true/>
 											<key>Normal Font</key>
-											<string>Inconsolata-Regular 18</string>
+											<string>JetBrainsMono-Regular 17</string>
 											<key>Option Key Sends</key>
 											<integer>0</integer>
+											<key>Original Guid</key>
+											<string>E7BE3285-E7A8-49FE-8950-2111872D5748</string>
 											<key>Prompt Before Closing 2</key>
 											<false/>
 											<key>Right Option Key Sends</key>
@@ -2757,20 +3309,20 @@
 											<key>Selected Text Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Green Component</key>
-												<real>0.0</real>
+												<string>0</string>
 												<key>Red Component</key>
-												<real>0.0</real>
+												<string>0</string>
 											</dict>
 											<key>Selection Color</key>
 											<dict>
 												<key>Blue Component</key>
-												<real>1</real>
+												<string>1</string>
 												<key>Green Component</key>
-												<real>0.8353000283241272</real>
+												<string>0.8353</string>
 												<key>Red Component</key>
-												<real>0.70980000495910645</real>
+												<string>0.7098</string>
 											</dict>
 											<key>Send Code When Idle</key>
 											<false/>
@@ -2786,6 +3338,53 @@
 											<string>xterm-256color</string>
 											<key>Transparency</key>
 											<real>0.0</real>
+											<key>Triggers</key>
+											<array>
+												<dict>
+													<key>action</key>
+													<string>iTermEnterWorkgroupTrigger</string>
+													<key>contentregex</key>
+													<string></string>
+													<key>disabled</key>
+													<false/>
+													<key>eventParams</key>
+													<dict>
+														<key>jobName</key>
+														<string>claude</string>
+													</dict>
+													<key>matchType</key>
+													<integer>113</integer>
+													<key>parameter</key>
+													<string>builtin.claudeCode</string>
+													<key>partial</key>
+													<false/>
+													<key>regex</key>
+													<string></string>
+												</dict>
+												<dict>
+													<key>action</key>
+													<string>iTermExitWorkgroupTrigger</string>
+													<key>contentregex</key>
+													<string></string>
+													<key>disabled</key>
+													<false/>
+													<key>eventParams</key>
+													<dict>
+														<key>jobName</key>
+														<string>claude</string>
+														<key>leaderOnly</key>
+														<true/>
+													</dict>
+													<key>matchType</key>
+													<integer>114</integer>
+													<key>parameter</key>
+													<string></string>
+													<key>partial</key>
+													<false/>
+													<key>regex</key>
+													<string></string>
+												</dict>
+											</array>
 											<key>Unlimited Scrollback</key>
 											<false/>
 											<key>Use Bold Font</key>
@@ -2803,159 +3402,59 @@
 											<key>Window Type</key>
 											<integer>0</integer>
 											<key>Working Directory</key>
-											<string>/Users/luis</string>
+											<string>/Users/sprak</string>
 										</dict>
-										<key>Bookmark Name</key>
-										<string>Default</string>
+										<key>Clippings Visible</key>
+										<false/>
 										<key>Columns</key>
-										<integer>160</integer>
-										<key>Commands</key>
-										<array/>
-										<key>Directories</key>
-										<array>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-pbxx2-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/facebookad-service</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/facebookad-service</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/facebookad-service/src</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/facebookad-service/src</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/facebookad-service</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/facebookad-service</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/facebookad-service/src</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-											<string>/Users/luis/go/src/github.com/promoboxx/go-facebook-client</string>
-										</array>
-										<key>Environment</key>
-										<dict>
-											<key>PWD</key>
-											<string>~/</string>
-										</dict>
-										<key>Hosts</key>
-										<array/>
+										<integer>124</integer>
 										<key>Is UTF-8</key>
 										<true/>
+										<key>Last Activity Ordinal</key>
+										<integer>100</integer>
+										<key>Name Controller State</key>
+										<dict>
+											<key>icon title stack</key>
+											<array/>
+											<key>window title stack</key>
+											<array/>
+										</dict>
+										<key>Overridden Fields</key>
+										<array>
+											<string>Original Guid</string>
+											<string>Guid</string>
+										</array>
 										<key>Program</key>
 										<dict>
 											<key>Type</key>
 											<string>Shell Launcher</string>
 										</dict>
 										<key>Rows</key>
-										<integer>38</integer>
-										<key>Session Default Name</key>
-										<string>Default</string>
+										<integer>28</integer>
 										<key>Session GUID</key>
-										<string>1753CC1A-C271-4C70-94F1-5A88C56664F8</string>
-										<key>Session Name</key>
-										<string>fish ~/</string>
-										<key>Session Window Title</key>
-										<string>fish ~/</string>
-										<key>Shell Integration Ever Used</key>
+										<string>530262B1-7354-4302-A564-55EC3AADCBB8</string>
+										<key>Session Stable ID</key>
+										<string>ptys_48VCR07CECJKY</string>
+										<key>Short Lived Single Use</key>
 										<false/>
+										<key>Should Expect Prompt Marks</key>
+										<true/>
 										<key>Substitutions</key>
 										<dict>
 											<key>$$$$</key>
 											<string>$$</string>
 										</dict>
 										<key>Working Directory</key>
-										<string>~/</string>
+										<string>/Users/sprak/github.com/BetterPool/splash-ios</string>
 									</dict>
 									<key>View Type</key>
 									<string>SessionView</string>
 									<key>frame</key>
 									<dict>
 										<key>height</key>
-										<real>726</real>
+										<real>662</real>
 										<key>width</key>
-										<real>1450</real>
+										<real>1267</real>
 										<key>x</key>
 										<real>0.0</real>
 										<key>y</key>
@@ -2968,9 +3467,9 @@
 							<key>frame</key>
 							<dict>
 								<key>height</key>
-								<real>726</real>
+								<real>662</real>
 								<key>width</key>
-								<real>1450</real>
+								<real>1267</real>
 								<key>x</key>
 								<real>0.0</real>
 								<key>y</key>
@@ -2979,20 +3478,811 @@
 							<key>isVertical</key>
 							<false/>
 						</dict>
+						<key>Tab GUID</key>
+						<string>006E67C1-06C8-42A3-A45C-8601F0772988</string>
+					</dict>
+					<dict>
+						<key>Pinned</key>
+						<false/>
+						<key>Root</key>
+						<dict>
+							<key>Splitter ID</key>
+							<string>B98C2273-D7B2-4412-BE5D-C72F91C30AEE</string>
+							<key>Subviews</key>
+							<array>
+								<dict>
+									<key>Is Active</key>
+									<integer>1</integer>
+									<key>Session</key>
+									<dict>
+										<key>Bookmark</key>
+										<dict>
+											<key>ASCII Anti Aliased</key>
+											<true/>
+											<key>ASCII Ligatures</key>
+											<false/>
+											<key>Ambiguous Double Width</key>
+											<false/>
+											<key>Ansi 0 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0</string>
+											</dict>
+											<key>Ansi 1 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0.8</string>
+											</dict>
+											<key>Ansi 10 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.2039216</string>
+												<key>Green Component</key>
+												<string>0.8862745</string>
+												<key>Red Component</key>
+												<string>0.5411764999999999</string>
+											</dict>
+											<key>Ansi 11 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.3098039</string>
+												<key>Green Component</key>
+												<string>0.9137255</string>
+												<key>Red Component</key>
+												<string>0.9882353</string>
+											</dict>
+											<key>Ansi 12 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.8117647</string>
+												<key>Green Component</key>
+												<string>0.6235294</string>
+												<key>Red Component</key>
+												<string>0.4470588</string>
+											</dict>
+											<key>Ansi 13 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.6588235</string>
+												<key>Green Component</key>
+												<string>0.4980392</string>
+												<key>Red Component</key>
+												<string>0.6784314</string>
+											</dict>
+											<key>Ansi 14 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.8862745</string>
+												<key>Green Component</key>
+												<string>0.8862745</string>
+												<key>Red Component</key>
+												<string>0.2039216</string>
+											</dict>
+											<key>Ansi 15 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.9254902</string>
+												<key>Green Component</key>
+												<string>0.9333333</string>
+												<key>Red Component</key>
+												<string>0.9333333</string>
+											</dict>
+											<key>Ansi 2 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.02352941</string>
+												<key>Green Component</key>
+												<string>0.6039215999999999</string>
+												<key>Red Component</key>
+												<string>0.3058824</string>
+											</dict>
+											<key>Ansi 3 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0.627451</string>
+												<key>Red Component</key>
+												<string>0.7686275</string>
+											</dict>
+											<key>Ansi 4 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.6431373</string>
+												<key>Green Component</key>
+												<string>0.3960784</string>
+												<key>Red Component</key>
+												<string>0.2039216</string>
+											</dict>
+											<key>Ansi 5 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.4823529</string>
+												<key>Green Component</key>
+												<string>0.3137255</string>
+												<key>Red Component</key>
+												<string>0.4588235</string>
+											</dict>
+											<key>Ansi 6 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.6039215999999999</string>
+												<key>Green Component</key>
+												<string>0.5960785</string>
+												<key>Red Component</key>
+												<string>0.02352941</string>
+											</dict>
+											<key>Ansi 7 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.8117647</string>
+												<key>Green Component</key>
+												<string>0.8431373</string>
+												<key>Red Component</key>
+												<string>0.827451</string>
+											</dict>
+											<key>Ansi 8 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.3254902</string>
+												<key>Green Component</key>
+												<string>0.3411765</string>
+												<key>Red Component</key>
+												<string>0.3333333</string>
+											</dict>
+											<key>Ansi 9 Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0.1607843</string>
+												<key>Green Component</key>
+												<string>0.1607843</string>
+												<key>Red Component</key>
+												<string>0.9372549</string>
+											</dict>
+											<key>BM Growl</key>
+											<true/>
+											<key>Background Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0</string>
+											</dict>
+											<key>Background Image Location</key>
+											<string></string>
+											<key>Badge Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>0.5</real>
+												<key>Blue Component</key>
+												<real>0.0</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.14910027384757996</real>
+												<key>Red Component</key>
+												<real>1</real>
+											</dict>
+											<key>Blinking Cursor</key>
+											<false/>
+											<key>Blur</key>
+											<false/>
+											<key>Bold Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>1</string>
+												<key>Green Component</key>
+												<string>1</string>
+												<key>Red Component</key>
+												<string>1</string>
+											</dict>
+											<key>Character Encoding</key>
+											<integer>4</integer>
+											<key>Close Sessions On End</key>
+											<true/>
+											<key>Columns</key>
+											<integer>80</integer>
+											<key>Command</key>
+											<string>/usr/local/bin/fish</string>
+											<key>Cursor Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>1</string>
+												<key>Green Component</key>
+												<string>1</string>
+												<key>Red Component</key>
+												<string>1</string>
+											</dict>
+											<key>Cursor Guide Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>0.25</real>
+												<key>Blue Component</key>
+												<real>1</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.92681378126144409</real>
+												<key>Red Component</key>
+												<real>0.70214027166366577</real>
+											</dict>
+											<key>Cursor Text Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0</string>
+											</dict>
+											<key>Cursor Type</key>
+											<integer>2</integer>
+											<key>Custom Command</key>
+											<string>No</string>
+											<key>Custom Directory</key>
+											<string>No</string>
+											<key>Default Bookmark</key>
+											<string>No</string>
+											<key>Description</key>
+											<string>Default</string>
+											<key>Disable Window Resizing</key>
+											<true/>
+											<key>Flashing Bell</key>
+											<false/>
+											<key>Foreground Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>1</string>
+												<key>Green Component</key>
+												<string>1</string>
+												<key>Red Component</key>
+												<string>1</string>
+											</dict>
+											<key>Guid</key>
+											<string>E7BE3285-E7A8-49FE-8950-2111872D5748</string>
+											<key>Horizontal Spacing</key>
+											<real>1</real>
+											<key>Idle Code</key>
+											<integer>0</integer>
+											<key>Initial Text</key>
+											<string></string>
+											<key>Jobs to Ignore</key>
+											<array>
+												<string>rlogin</string>
+												<string>ssh</string>
+												<string>slogin</string>
+												<string>telnet</string>
+											</array>
+											<key>Keyboard Map</key>
+											<dict>
+												<key>0x2d-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1f</string>
+												</dict>
+												<key>0x32-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x00</string>
+												</dict>
+												<key>0x33-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1b</string>
+												</dict>
+												<key>0x34-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1c</string>
+												</dict>
+												<key>0x35-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1d</string>
+												</dict>
+												<key>0x36-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1e</string>
+												</dict>
+												<key>0x37-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1f</string>
+												</dict>
+												<key>0x38-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x7f</string>
+												</dict>
+												<key>0xf700-0x220000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2A</string>
+												</dict>
+												<key>0xf700-0x240000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;5A</string>
+												</dict>
+												<key>0xf700-0x260000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;6A</string>
+												</dict>
+												<key>0xf700-0x280000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1b 0x1b 0x5b 0x41</string>
+												</dict>
+												<key>0xf701-0x220000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2B</string>
+												</dict>
+												<key>0xf701-0x240000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;5B</string>
+												</dict>
+												<key>0xf701-0x260000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;6B</string>
+												</dict>
+												<key>0xf701-0x280000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1b 0x1b 0x5b 0x42</string>
+												</dict>
+												<key>0xf702-0x220000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2D</string>
+												</dict>
+												<key>0xf702-0x240000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;5D</string>
+												</dict>
+												<key>0xf702-0x260000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;6D</string>
+												</dict>
+												<key>0xf702-0x280000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1b 0x1b 0x5b 0x44</string>
+												</dict>
+												<key>0xf703-0x220000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2C</string>
+												</dict>
+												<key>0xf703-0x240000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;5C</string>
+												</dict>
+												<key>0xf703-0x260000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;6C</string>
+												</dict>
+												<key>0xf703-0x280000</key>
+												<dict>
+													<key>Action</key>
+													<integer>11</integer>
+													<key>Text</key>
+													<string>0x1b 0x1b 0x5b 0x43</string>
+												</dict>
+												<key>0xf704-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2P</string>
+												</dict>
+												<key>0xf705-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2Q</string>
+												</dict>
+												<key>0xf706-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2R</string>
+												</dict>
+												<key>0xf707-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2S</string>
+												</dict>
+												<key>0xf708-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[15;2~</string>
+												</dict>
+												<key>0xf709-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[17;2~</string>
+												</dict>
+												<key>0xf70a-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[18;2~</string>
+												</dict>
+												<key>0xf70b-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[19;2~</string>
+												</dict>
+												<key>0xf70c-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[20;2~</string>
+												</dict>
+												<key>0xf70d-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[21;2~</string>
+												</dict>
+												<key>0xf70e-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[23;2~</string>
+												</dict>
+												<key>0xf70f-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[24;2~</string>
+												</dict>
+												<key>0xf729-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2H</string>
+												</dict>
+												<key>0xf729-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;5H</string>
+												</dict>
+												<key>0xf72b-0x20000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;2F</string>
+												</dict>
+												<key>0xf72b-0x40000</key>
+												<dict>
+													<key>Action</key>
+													<integer>10</integer>
+													<key>Text</key>
+													<string>[1;5F</string>
+												</dict>
+											</dict>
+											<key>Link Color</key>
+											<dict>
+												<key>Alpha Component</key>
+												<real>1</real>
+												<key>Blue Component</key>
+												<real>0.73422712087631226</real>
+												<key>Color Space</key>
+												<string>sRGB</string>
+												<key>Green Component</key>
+												<real>0.35915297269821167</real>
+												<key>Red Component</key>
+												<real>0.0</real>
+											</dict>
+											<key>Mouse Reporting</key>
+											<true/>
+											<key>Name</key>
+											<string>Default</string>
+											<key>Non Ascii Font</key>
+											<string>Monaco 12</string>
+											<key>Non-ASCII Anti Aliased</key>
+											<true/>
+											<key>Normal Font</key>
+											<string>JetBrainsMono-Regular 17</string>
+											<key>Option Key Sends</key>
+											<integer>0</integer>
+											<key>Prompt Before Closing 2</key>
+											<false/>
+											<key>Right Option Key Sends</key>
+											<integer>0</integer>
+											<key>Rows</key>
+											<integer>25</integer>
+											<key>Screen</key>
+											<integer>-1</integer>
+											<key>Scrollback Lines</key>
+											<integer>1000</integer>
+											<key>Selected Text Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>0</string>
+												<key>Green Component</key>
+												<string>0</string>
+												<key>Red Component</key>
+												<string>0</string>
+											</dict>
+											<key>Selection Color</key>
+											<dict>
+												<key>Blue Component</key>
+												<string>1</string>
+												<key>Green Component</key>
+												<string>0.8353</string>
+												<key>Red Component</key>
+												<string>0.7098</string>
+											</dict>
+											<key>Send Code When Idle</key>
+											<false/>
+											<key>Shortcut</key>
+											<string></string>
+											<key>Silence Bell</key>
+											<false/>
+											<key>Sync Title</key>
+											<false/>
+											<key>Tags</key>
+											<array/>
+											<key>Terminal Type</key>
+											<string>xterm-256color</string>
+											<key>Transparency</key>
+											<real>0.0</real>
+											<key>Triggers</key>
+											<array>
+												<dict>
+													<key>action</key>
+													<string>iTermEnterWorkgroupTrigger</string>
+													<key>contentregex</key>
+													<string></string>
+													<key>disabled</key>
+													<false/>
+													<key>eventParams</key>
+													<dict>
+														<key>jobName</key>
+														<string>claude</string>
+													</dict>
+													<key>matchType</key>
+													<integer>113</integer>
+													<key>parameter</key>
+													<string>builtin.claudeCode</string>
+													<key>partial</key>
+													<false/>
+													<key>regex</key>
+													<string></string>
+												</dict>
+												<dict>
+													<key>action</key>
+													<string>iTermExitWorkgroupTrigger</string>
+													<key>contentregex</key>
+													<string></string>
+													<key>disabled</key>
+													<false/>
+													<key>eventParams</key>
+													<dict>
+														<key>jobName</key>
+														<string>claude</string>
+														<key>leaderOnly</key>
+														<true/>
+													</dict>
+													<key>matchType</key>
+													<integer>114</integer>
+													<key>parameter</key>
+													<string></string>
+													<key>partial</key>
+													<false/>
+													<key>regex</key>
+													<string></string>
+												</dict>
+											</array>
+											<key>Unlimited Scrollback</key>
+											<false/>
+											<key>Use Bold Font</key>
+											<true/>
+											<key>Use Bright Bold</key>
+											<true/>
+											<key>Use Italic Font</key>
+											<true/>
+											<key>Use Non-ASCII Font</key>
+											<false/>
+											<key>Vertical Spacing</key>
+											<real>1</real>
+											<key>Visual Bell</key>
+											<true/>
+											<key>Window Type</key>
+											<integer>0</integer>
+											<key>Working Directory</key>
+											<string>/Users/sprak</string>
+										</dict>
+										<key>Clippings Visible</key>
+										<false/>
+										<key>Columns</key>
+										<integer>124</integer>
+										<key>Is UTF-8</key>
+										<true/>
+										<key>Last Activity Ordinal</key>
+										<integer>103</integer>
+										<key>Name Controller State</key>
+										<dict>
+											<key>icon title stack</key>
+											<array/>
+											<key>window title stack</key>
+											<array/>
+										</dict>
+										<key>Program</key>
+										<dict>
+											<key>Type</key>
+											<string>Shell Launcher</string>
+										</dict>
+										<key>Rows</key>
+										<integer>28</integer>
+										<key>Session GUID</key>
+										<string>58E4EDAD-6EC0-4C0F-B3A0-55553ED68002</string>
+										<key>Session Stable ID</key>
+										<string>ptys_53E73XNM77ANG</string>
+										<key>Short Lived Single Use</key>
+										<false/>
+										<key>Should Expect Prompt Marks</key>
+										<true/>
+										<key>Substitutions</key>
+										<dict>
+											<key>$$$$</key>
+											<string>$$</string>
+										</dict>
+										<key>Working Directory</key>
+										<string>/Users/sprak</string>
+									</dict>
+									<key>View Type</key>
+									<string>SessionView</string>
+									<key>frame</key>
+									<dict>
+										<key>height</key>
+										<real>662</real>
+										<key>width</key>
+										<real>1267</real>
+										<key>x</key>
+										<real>0.0</real>
+										<key>y</key>
+										<real>0.0</real>
+									</dict>
+								</dict>
+							</array>
+							<key>View Type</key>
+							<string>Splitter</string>
+							<key>frame</key>
+							<dict>
+								<key>height</key>
+								<real>662</real>
+								<key>width</key>
+								<real>1267</real>
+								<key>x</key>
+								<real>0.0</real>
+								<key>y</key>
+								<real>0.0</real>
+							</dict>
+							<key>isVertical</key>
+							<false/>
+						</dict>
+						<key>Tab GUID</key>
+						<string>3FF18122-BD13-4507-AC29-EE115345DA01</string>
 					</dict>
 				</array>
 				<key>TerminalGuid</key>
 				<string>pty-71DEC344-3D84-4E60-A57D-B51B2C0A006E</string>
+				<key>Toolbelt</key>
+				<dict/>
+				<key>Toolbelt Proportions</key>
+				<dict>
+					<key>proportions</key>
+					<array>
+						<dict>
+							<key>heightAsFraction</key>
+							<real>1</real>
+							<key>name</key>
+							<string>Session Status</string>
+						</dict>
+					</array>
+				</dict>
 				<key>Use Transparency</key>
 				<true/>
 				<key>Width</key>
-				<real>1450</real>
+				<real>1267</real>
 				<key>Window Type</key>
 				<integer>0</integer>
+				<key>Window Type Percentage</key>
+				<array>
+					<real>-1</real>
+					<real>-1</real>
+				</array>
 				<key>X Origin</key>
-				<real>145</real>
-				<key>Y Origin</key>
 				<real>255</real>
+				<key>Y Origin</key>
+				<real>349</real>
 			</dict>
 		</array>
 	</dict>
